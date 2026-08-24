@@ -1,0 +1,6 @@
+{
+  "name": "Student Task & Deadline Tracker",
+  "description": "A practical and easy-to-use task, assignment, and deadline tracking application designed for Senior High School students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
